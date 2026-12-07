@@ -1,0 +1,378 @@
+{
+  "format": 1,
+  "updated": "2026-12-07",
+  "note": "Adresses des radios de départ d’ONDA. Seuls les flux (streams) sont repris par l’app ; une station absente garde les adresses de l’app.",
+  "stations": [
+    {
+      "id": "fip",
+      "name": "FIP",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/fip/fip.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fip-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fip-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "fip-jazz",
+      "name": "FIP Jazz",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/fipjazz/fipjazz.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fipjazz-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fipjazz-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "fip-groove",
+      "name": "FIP Groove",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/fipgroove/fipgroove.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fipgroove-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fipgroove-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "fip-rock",
+      "name": "FIP Rock",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/fiprock/fiprock.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fiprock-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fiprock-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "fip-electro",
+      "name": "FIP Electro",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/fipelectro/fipelectro.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fipelectro-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/fipelectro-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "france-inter",
+      "name": "France Inter",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/franceinter/franceinter.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/franceinter-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/franceinter-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "france-culture",
+      "name": "France Culture",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/franceculture/franceculture.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/franceculture-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/franceculture-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "france-musique",
+      "name": "France Musique",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/francemusique/francemusique.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/francemusique-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/francemusique-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "franceinfo",
+      "name": "franceinfo",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/franceinfo/franceinfo.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/franceinfo-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/franceinfo-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "mouv",
+      "name": "Mouv'",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://stream.radiofrance.fr/mouv/mouv.m3u8?id=radiofrance",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 280,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/mouv-hifi.aac",
+          "format": "icecast",
+          "codec": "AAC",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "label": "AAC 192"
+        },
+        {
+          "url": "https://icecast.radiofrance.fr/mouv-midfi.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "label": "MP3 128"
+        }
+      ]
+    },
+    {
+      "id": "bbc-radio-1",
+      "name": "BBC Radio 1",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one.m3u8",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 320,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d320000.norewind.m3u8",
+          "format": "hls",
+          "codec": "AAC",
+          "bitrate": 320,
+          "label": "HLS AAC 320"
+        },
+        {
+          "url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8",
+          "format": "hls",
+          "codec": "AAC",
+          "bitrate": 128,
+          "label": "HLS AAC 128"
+        }
+      ]
+    },
+    {
+      "id": "bbc-radio-2",
+      "name": "BBC Radio 2",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two.m3u8",
+          "format": "hls",
+          "codec": "AAC (ABR)",
+          "bitrate": 320,
+          "label": "HLS adaptatif"
+        },
+        {
+          "url": "https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d320000.norewind.m3u8",
+          "format": "hls",
+          "codec": "AAC",
+          "bitrate": 320,
+          "label": "HLS AAC 320"
+        },
+        {
+          "url": "https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8",
+          "format": "hls",
+          "codec": "AAC",
+          "bitrate": 128,
+          "label": "HLS AAC 128"
+        }
+      ]
+    },
+    {
+      "id": "bfm-business",
+      "name": "BFM Business",
+      "lastChecked": "2026-12-06",
+      "streams": [
+        {
+          "url": "https://audio.bfmtv.com/bfmbusiness_128.mp3",
+          "format": "icecast",
+          "codec": "MP3",
+          "bitrate": 256,
+          "sampleRate": 48000,
+          "label": "MP3 256"
+        }
+      ]
+    }
+  ]
+}
