@@ -56,7 +56,12 @@ def show(args):
     if c!=200: return (st,slug,'flux %s'%c,None)
     m=re.search(r'<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>',head,re.S)
     title=html.unescape(m.group(1)).strip() if m else slug.replace('-',' ')
-    return (st,slug,'ok',{'t':title,'c':st,'p':slug,'f':f.group(0),'i':meta(h,'og:image')})
+    # Flux « vide » : un seul épisode qui renvoie vers l'appli Radio France.
+    if len(head)<12000 and head.count('<item>')==1 and 'Retrouvez tous les' in head: return (st,slug,'vide',f.group(0))
+    # Vignette du flux : celle de la page est parfois une image générique.
+    img=re.search(r'<itunes:image href="([^"]+)"',head)
+    img=re.sub(r'/\d+x\d+(\?.*)?$','/400x400?webp=false',html.unescape(img.group(1))) if img else meta(h,'og:image')
+    return (st,slug,'ok',{'t':title,'c':st,'p':slug,'f':f.group(0),'i':img})
 pairs=[]
 for st in stations:
     a=set(slugs_of(st)); l=listed(st); s=sorted(a|l); print(st,len(a),'dans les archives,',len(l-a),'en plus par les listes',flush=True); pairs+=[(st,x) for x in s]
@@ -65,7 +70,8 @@ ok={}
 for r in results:
     if r[2]=='ok': ok.setdefault(r[3]['f'],r[3])
 idx=sorted(ok.values(),key=lambda e:e['t'].lower())
-data=json.dumps({'v':1,'shows':idx},ensure_ascii=False,separators=(',',':')).encode()
+vides=sorted({r[3] for r in results if r[2]=='vide'})
+data=json.dumps({'v':1,'shows':idx,'vides':vides},ensure_ascii=False,separators=(',',':')).encode()
 # Garde-fou : un index anormalement petit (site changé ou bloqué) ne remplace pas le précédent.
 if len(idx)<500:
     print('bilan',[r[2] for r in results][:20]); sys.exit(f'Index trop petit ({len(idx)} émissions) : fichier non remplacé')
