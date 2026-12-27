@@ -56,7 +56,7 @@ def show(args):
     if c!=200: return (st,slug,'flux %s'%c,None)
     m=re.search(r'<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>',head,re.S)
     title=html.unescape(m.group(1)).strip() if m else slug.replace('-',' ')
-    return (st,slug,'ok',{'t':title,'c':st,'f':f.group(0),'i':meta(h,'og:image')})
+    return (st,slug,'ok',{'t':title,'c':st,'p':slug,'f':f.group(0),'i':meta(h,'og:image')})
 pairs=[]
 for st in stations:
     a=set(slugs_of(st)); l=listed(st); s=sorted(a|l); print(st,len(a),'dans les archives,',len(l-a),'en plus par les listes',flush=True); pairs+=[(st,x) for x in s]
