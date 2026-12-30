@@ -1,0 +1,33 @@
+name: Nouvelles séries
+
+on:
+  schedule:
+    - cron: "43 3 * * *" # chaque nuit
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/build_series.mjs
+      - tools/series.ts
+      - .github/workflows/nouvelles-series.yml
+
+permissions:
+  contents: write
+
+jobs:
+  series:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node tools/build_series.mjs
+      - name: Enregistrer le fichier
+        run: |
+          git add nouvelles-series.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Nouvelles séries mises à jour"
+          git pull --rebase
+          git push
